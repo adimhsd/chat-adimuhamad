@@ -1,8 +1,10 @@
-const CACHE_NAME = 'sontoloyo-ai-pwa-v1';
+const CACHE_NAME = 'sontoloyo-ai-pwa-v2';
 const PRECACHE_ASSETS = [
-  '/manifest.json',
-  '/icons/icon-192x192.png',
-  '/icons/icon-512x512.png',
+  '/manifest.json?v=2',
+  '/icons/icon-192x192.png?v=2',
+  '/icons/icon-192x192-maskable.png?v=2',
+  '/icons/icon-512x512.png?v=2',
+  '/icons/icon-512x512-maskable.png?v=2',
 ];
 
 self.addEventListener('install', (event) => {

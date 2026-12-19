@@ -11,8 +11,13 @@ export const metadata: Metadata = {
     title: 'Sontoloyo AI',
   },
   icons: {
-    icon: '/favicon.ico',
-    apple: '/icons/icon-180x180.png',
+    icon: [
+      { url: '/favicon.ico?v=2', sizes: 'any' },
+      { url: '/icons/icon-96x96.png?v=2', sizes: '96x96', type: 'image/png' },
+      { url: '/icons/icon-192x192.png?v=2', sizes: '192x192', type: 'image/png' },
+    ],
+    shortcut: '/favicon.ico?v=2',
+    apple: '/icons/apple-touch-icon.png?v=2',
   },
 };
 
@@ -69,14 +74,13 @@ export default function RootLayout({
           rel="stylesheet"
         />
         {/* PWA Meta Tags */}
-        <link rel="manifest" href="/manifest.json" />
+        <link rel="manifest" href="/manifest.json?v=2" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content="Sontoloyo AI" />
-        <link rel="apple-touch-icon" href="/icons/icon-180x180.png" />
-        <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png" />
-        <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png" />
-        <link rel="apple-touch-icon" sizes="128x128" href="/icons/icon-128x128.png" />
+        <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png?v=2" />
+        <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png?v=2" />
+        <link rel="apple-touch-icon" sizes="128x128" href="/icons/icon-128x128.png?v=2" />
         <link
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
           rel="stylesheet"
